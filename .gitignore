@@ -1,0 +1,54 @@
+# Prerequisites
+*.pyc
+*.pyo
+*.pyd
+__pycache__/
+*.py.class
+
+# Virtual Environments
+.venv/
+venv/
+ENV/
+env/
+venv.bak/
+
+# Environment Variables & Secrets
+.env
+.env.local
+.env.production
+.env.development
+.env.staging
+*.pem
+
+# ADK & Deployment Artifacts
+deployment_metadata.json
+.agent_engine_config.json
+adk_artifacts/
+*.log
+
+# Pytest & Test Coverage
+.pytest_cache/
+.coverage
+coverage.xml
+htmlcov/
+.tox/
+
+# Packaging & Distribution
+build/
+dist/
+*.egg-info/
+*.egg
+*.manifest
+*.spec
+
+# IDE & OS Files
+.DS_Store
+.DS_Store?
+._*
+.spotlight-V100
+.Trashes
+.vscode/
+.idea/
+*.swp
+*.swo
+bq_adk_agent_ge/.adk/session.db
